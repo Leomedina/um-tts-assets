@@ -23,11 +23,15 @@
       {
         "date": "2026-10-25",
         "version": 2
+      },
+      {
+        "date": "2026-11-16",
+        "version": 3
       }
     ],
-    "last_updated": "2026-10-25",
-    "sha256": "0eaaa56ff01d89a9fa1828a27cc1f63de9ad41491a0c7a1d5c579a498cc427f0",
-    "version": 2
+    "last_updated": "2026-11-16",
+    "sha256": "e0d76fab94e436b9fb2e195ffde35c777c41d21d8df003bc4632ebd4fd412fea",
+    "version": 3
   },
   "um-evergreen/buffy/buffy.png": {
     "history": [
@@ -38,11 +42,15 @@
       {
         "date": "2026-10-25",
         "version": 2
+      },
+      {
+        "date": "2026-11-16",
+        "version": 3
       }
     ],
-    "last_updated": "2026-10-25",
-    "sha256": "c5d08a7f96bf37593ed71690d3020eaf8c39ce03b16c3459a9fa917c625d9329",
-    "version": 2
+    "last_updated": "2026-11-16",
+    "sha256": "f59aab7ee3f093bc9516e822dc362841f5ea8a43920805c94e24ba05f85cb123",
+    "version": 3
   },
   "um-evergreen/buffy/spike.png": {
     "history": [
@@ -53,11 +61,15 @@
       {
         "date": "2026-10-25",
         "version": 2
+      },
+      {
+        "date": "2026-11-16",
+        "version": 3
       }
     ],
-    "last_updated": "2026-10-25",
-    "sha256": "5d454de44cbc10e5eb13bdf21d1b5cabb0bb396230fc763a4d4240bbc282dc32",
-    "version": 2
+    "last_updated": "2026-11-16",
+    "sha256": "5b151cb708e235f3eb23a6494139b953b6cca1e49096095861512b56a0cc11cd",
+    "version": 3
   },
   "um-evergreen/buffy/willow.png": {
     "history": [
@@ -68,11 +80,15 @@
       {
         "date": "2026-10-25",
         "version": 2
+      },
+      {
+        "date": "2026-11-16",
+        "version": 3
       }
     ],
-    "last_updated": "2026-10-25",
-    "sha256": "fffa2a99f98c05a9c48c0c2c9466c9d33d350cd87543a9d213b007211f2a6fc5",
-    "version": 2
+    "last_updated": "2026-11-16",
+    "sha256": "96159747a3f9bf5789db117d60d09f8522524e89ffd2e9414ff832dd7bf70fca",
+    "version": 3
   },
   "um-evergreen/season-1/arthur.png": {
     "history": [
@@ -101,11 +117,15 @@
       {
         "date": "2026-10-25",
         "version": 1
+      },
+      {
+        "date": "2026-11-16",
+        "version": 2
       }
     ],
-    "last_updated": "2026-10-25",
-    "sha256": "63f3a8e4c8ec7dfbb5b1de36ba99607077ce4f912b91b759ff190d2c2f4ef106",
-    "version": 1
+    "last_updated": "2026-11-16",
+    "sha256": "8e26616ed2c214a62321e527129a91bc433d1cc59eaa86ae62e2117cfa31ba8d",
+    "version": 2
   },
   "um-evergreen/season-1/jekyll-and-hyde.png": {
     "history": [
