@@ -81,7 +81,7 @@ SEASON_ASSETS: Dict[str, List[dict]] = {
         },
         {
             "name": "Willow",
-            "source": EVERGREEN_DIR / "_BuffyRework" / "_final_tts" / "WillowV2.png",
+            "source": EVERGREEN_DIR / "_BuffyRework" / "_final_tts" / "Willow.png",
             "repo_rel": "um-evergreen/buffy/willow.png",
             "fighter_guids": ["9e79df"],
             "deck_slot": "176",
@@ -92,7 +92,6 @@ SEASON_ASSETS: Dict[str, List[dict]] = {
             "repo_rel": "um-evergreen/buffy/abilities-buffy-set.png",
             "fighter_guids": ["758e7d", "8ae8f5", "b9d8a4", "9e79df"],
             "deck_slot": "3",
-            "extra_hero_cards": {"9e79df": [318]},
         },
     ],
     "season-1": [

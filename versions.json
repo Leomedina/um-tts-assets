@@ -8,11 +8,15 @@
       {
         "date": "2026-10-25",
         "version": 2
+      },
+      {
+        "date": "2026-12-18",
+        "version": 3
       }
     ],
-    "last_updated": "2026-10-25",
-    "sha256": "d4f27dc513593eaf059e11ce23e8e14bd3ec299724d88e222d34643573632558",
-    "version": 2
+    "last_updated": "2026-12-18",
+    "sha256": "1960e055a77f421141c07ecf4f38475539b64879e9b6d0f4c074afe1e1d16f01",
+    "version": 3
   },
   "um-evergreen/buffy/angel.png": {
     "history": [
@@ -27,11 +31,15 @@
       {
         "date": "2026-11-16",
         "version": 3
+      },
+      {
+        "date": "2026-12-18",
+        "version": 4
       }
     ],
-    "last_updated": "2026-11-16",
-    "sha256": "e0d76fab94e436b9fb2e195ffde35c777c41d21d8df003bc4632ebd4fd412fea",
-    "version": 3
+    "last_updated": "2026-12-18",
+    "sha256": "3cecd300c5b88daa807e371e54c985bc0f9390af827eb22d943260c9ae80c2d9",
+    "version": 4
   },
   "um-evergreen/buffy/buffy.png": {
     "history": [
@@ -46,11 +54,15 @@
       {
         "date": "2026-11-16",
         "version": 3
+      },
+      {
+        "date": "2026-12-18",
+        "version": 4
       }
     ],
-    "last_updated": "2026-11-16",
-    "sha256": "f59aab7ee3f093bc9516e822dc362841f5ea8a43920805c94e24ba05f85cb123",
-    "version": 3
+    "last_updated": "2026-12-18",
+    "sha256": "dcc3d6be62bd3206c480d3b1953b70385f5c2daae51325a329203f25eab687ec",
+    "version": 4
   },
   "um-evergreen/buffy/spike.png": {
     "history": [
@@ -65,11 +77,15 @@
       {
         "date": "2026-11-16",
         "version": 3
+      },
+      {
+        "date": "2026-12-18",
+        "version": 4
       }
     ],
-    "last_updated": "2026-11-16",
-    "sha256": "5b151cb708e235f3eb23a6494139b953b6cca1e49096095861512b56a0cc11cd",
-    "version": 3
+    "last_updated": "2026-12-18",
+    "sha256": "ff94a0955dcdc351a9be3e4359590b68caba0c604dd58831a2424958715e48fd",
+    "version": 4
   },
   "um-evergreen/buffy/willow.png": {
     "history": [
@@ -84,11 +100,15 @@
       {
         "date": "2026-11-16",
         "version": 3
+      },
+      {
+        "date": "2026-12-18",
+        "version": 4
       }
     ],
-    "last_updated": "2026-11-16",
-    "sha256": "96159747a3f9bf5789db117d60d09f8522524e89ffd2e9414ff832dd7bf70fca",
-    "version": 3
+    "last_updated": "2026-12-18",
+    "sha256": "5a0d48b069efe8f21e75e576ecb469c6416885c85da51dad13d8faa5d7275c3b",
+    "version": 4
   },
   "um-evergreen/season-1/arthur.png": {
     "history": [
